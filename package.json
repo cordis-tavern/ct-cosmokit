@@ -1,5 +1,5 @@
 {
-  "name": "@cordis-tavern/cosmokit",
+  "name": "@cordis-tavern/ct-cosmokit",
   "description": "A collection of common utilities",
   "version": "1.10.1",
   "publishConfig": {
